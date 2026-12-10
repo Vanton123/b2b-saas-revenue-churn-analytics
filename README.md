@@ -58,7 +58,7 @@ Khi đối chiếu chéo trạng thái tài khoản ở bảng cha (`ravenstack_
 
 ---
 
-## 6. Giao diện Dashboard 3 trang(https://github.com/Vanton123/b2b-saas-revenue-churn-analytics/tree/main/images)
+## 6. [Giao diện Dashboard 3 trang](https://github.com/Vanton123/b2b-saas-revenue-churn-analytics/tree/main/images)
 * **Page 1 — Revenue & Churn Executive Overview:** Theo dõi Active MRR, Churn theo ngành/gói cước, Gross New MRR Trend và Slicers động.
 * **Page 2 — Product Quality & Churn Root-Cause Diagnostics:** Heatmap `Industry × Reason`, Partial Churn, Pre-Churn Signals và Top 10 Features lỗi cao nhất.
 * **Page 3 — Support Diagnostics & Executive Action Plan:** Đối chiếu SLA/CSAT theo trạng thái & mức độ ưu tiên, kèm 3 hộp kế hoạch hành động.
